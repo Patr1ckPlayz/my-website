@@ -1,0 +1,29 @@
+/* Layout & Reset */
+* { box-sizing: border-box; }
+body { font-family: 'Arial', sans-serif; margin: 0; background: #f9f9f9; color: #333; line-height: 1.6; }
+.container { width: 85%; max-width: 1100px; margin: auto; padding: 40px 0; }
+
+/* Navigation */
+header { background: #1a365d; color: white; padding: 1rem 0; }
+nav { width: 85%; margin: auto; display: flex; justify-content: space-between; align-items: center; }
+nav ul { list-style: none; display: flex; margin: 0; }
+nav ul li { margin-left: 20px; }
+nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+.active { border-bottom: 2px solid #ed8936; }
+
+/* Hero Section */
+.hero { background: linear-gradient(rgba(26,54,93,0.8), rgba(26,54,93,0.8)), url('https://via.placeholder.com/1200x400'); background-size: cover; color: white; text-align: center; padding: 100px 20px; }
+.btn { display: inline-block; background: #ed8936; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; margin-top: 15px; border: none; cursor: pointer; }
+
+/* Table Styling */
+.class-table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+.class-table th, .class-table td { border: 1px solid #ddd; padding: 15px; text-align: left; }
+.class-table th { background: #f2f2f2; }
+
+/* Form Styling */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+input, textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; }
+textarea { height: 100px; }
+
+/* Footer */
+footer { text-align: center; background: #333; color: white; padding: 20px 0; margin-top: 40px; }
